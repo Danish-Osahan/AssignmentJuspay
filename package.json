@@ -1,0 +1,27 @@
+{
+  "name": "scratch-rescript",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "rescript && vite --port 3000",
+    "res:build": "rescript",
+    "res:dev": "rescript watch",
+    "dev": "vite",
+    "build": "rescript && vite build",
+    "test": "rescript && node src/test/ScriptTest.res.mjs && node src/test/EngineTest.res.mjs && node src/test/HeroTest.res.mjs"
+  },
+  "dependencies": {
+    "@rescript/react": "^0.15.0",
+    "@rescript/runtime": "^12.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rescript": "^12.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.2"
+  }
+}
