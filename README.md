@@ -4,7 +4,7 @@ Juspay ReactJS Challenge: a visual code editor similar to [MIT Scratch](https://
 
 Drag blocks into a script, give every sprite its own script, and press **Play**. When two sprites collide they **swap animations** (the hero feature).
 
-**Live demo:** _add link after deploy_
+**Live demo:** [assignment-juspay-danish.netlify.app](https://assignment-juspay-danish.netlify.app)
 
 ![Desktop: just after the hero collision swap](docs/desktop.jpg)
 
